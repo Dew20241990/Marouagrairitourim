@@ -1,0 +1,7 @@
+{
+  "name": "Grairi Travel & Tourism",
+  "description": "Grairi Travel & Tourism Agency (GTTP) is a premium global TravelTech platform founded by Mrs. Marwa Grairi. Specializing in international logistics, visa processing, and spiritual journeys.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
